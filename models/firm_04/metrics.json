@@ -1,0 +1,18 @@
+{
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "firm": "firm_04",
+  "validation": {
+    "eval_loss": 0.0018264777027070522,
+    "eval_runtime": 8.2473,
+    "eval_samples_per_second": 12.125,
+    "eval_steps_per_second": 12.125,
+    "epoch": 1.0
+  },
+  "test": {
+    "eval_loss": 0.0023145945742726326,
+    "eval_runtime": 8.2981,
+    "eval_samples_per_second": 12.051,
+    "eval_steps_per_second": 12.051,
+    "epoch": 1.0
+  }
+}
